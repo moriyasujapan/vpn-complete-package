@@ -1,0 +1,114 @@
+---
+# AlgoVPN 完全設定ファイル v2.0.3
+# このファイルを /opt/algo/config.cfg として保存してください
+
+### 基本VPN設定 ###
+
+# サーバー名（証明書のCNに使用）
+server_name: allvpn.shogun.works
+
+# オンデマンドVPN（モバイル用）
+ondemand_cellular: false
+ondemand_wifi: false
+
+# DNS広告ブロック
+dns_adblocking: true
+
+# SSHトンネリング（通常は無効）
+ssh_tunneling: false
+
+# WireGuard有効化
+wireguard_enabled: true
+
+# IKEv2/IPsec有効化
+ipsec_enabled: true
+
+# PKI（証明書）をディスクに保存
+store_pki: true
+
+# PKI（証明書）をRAMに保存しない
+pki_in_tmpfs: false
+
+# DNS暗号化（無効）
+dns_encryption: false
+
+### システム管理 ###
+
+# 自動再起動を無効化（VPNサーバーは常時稼働）
+unattended_reboot: false
+
+# 自動再起動時刻（有効時のみ）
+unattended_reboot_time: "03:00"
+
+# セキュリティアップデートの自動適用
+unattended_upgrades_enabled: true
+
+# アップデート除外パッケージ
+unattended_upgrades_blacklist: []
+
+### セキュリティ設定 ###
+
+# SSH認証試行回数
+ssh_tunneling_max_attempts: 3
+
+# CA証明書有効期限（日数）
+ca_expiry_days: 3650
+
+# クライアント証明書有効期限（日数）
+cert_expiry_days: 365
+
+# fail2ban（侵入検知）無効
+fail2ban_enabled: false
+
+# SSHパスワード認証を許可
+ssh_password_authentication: true
+
+# CA証明書パスワード（ランダム生成）
+ca_password: "CHANGE_THIS_TO_RANDOM_STRING"
+
+### VPNユーザーリスト ###
+# algo-users.txtから自動生成される場合、この部分は置換されます
+
+users:
+  - user01
+  - user02
+  - user03
+  - user04
+  - user05
+  - user06
+  - user07
+  - user08
+  - user09
+  - user10
+  - user11
+  - user12
+  - user13
+  - user14
+  - user15
+  - user16
+  - user17
+  - user18
+  - user19
+  - user20
+  - user21
+  - user22
+  - user23
+  - user24
+  - user25
+  - user26
+  - user27
+  - user28
+  - user29
+  - user30
+
+### オプション設定（通常は不要）###
+
+# サーバーIP（自動検出される場合は不要）
+# server_ip: 64.176.63.133
+
+# クラウドプロバイダー（既存サーバーの場合はlocal）
+# provider: local
+
+# ローカルサービス設定（通常は不要）
+# local_service_ip: 172.16.0.1
+# local_service_port: 4160
